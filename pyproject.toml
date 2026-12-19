@@ -1,0 +1,58 @@
+[project]
+name = "from-documents-to-batches"
+version = "0.1.0"
+description = "From documents to training batches: tokenization, padding, packing, storage, shuffling, data loading and SFT chat formatting, each step measured"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "huggingface-hub>=2.4.0",
+    "numpy>=2.0",
+    "tokenizers>=0.22",
+    "torch==2.6.0",
+    "torchdata==0.11.0",
+    "transformers==5.27.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.24,<0.12.0"]
+build-backend = "uv_build"
+
+# CPU-only torch wheels: everything here runs on a laptop without a GPU.
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[dependency-groups]
+# trl is only used to compare against our SFT packing (benchmarks and one test).
+dev = ["mypy>=2.4.1", "pytest>=9.2.0", "ruff>=0.17.3", "trl==1.20.0"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF", "D"]
+ignore = ["D105", "D107", "D203", "D213", "D413"]
+per-file-ignores = { "tests/*" = ["D103"] }
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+files = ["src", "tests"]
+
+# These packages ship no type stubs.
+[[tool.mypy.overrides]]
+module = ["torchdata", "torchdata.*", "datasets", "datasets.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.uv.build-backend]
+module-name = "model_input"

@@ -1,0 +1,129 @@
+{
+ "label": "measured",
+ "data": "toy_corpus(10000, seed=0); split_long, then placement of whole pieces",
+ "next_fit": {
+  "16": {
+   "docs_longer_than_row": 2106,
+   "pieces": 13686,
+   "rows": 9646,
+   "rows_lower_bound": 7954,
+   "padding_share": 0.1754,
+   "cross_doc_label_share": 0.0,
+   "tokens_seeing_other_docs_share": 0.0,
+   "ignored_label_share": 0.0887,
+   "ms": 1.75
+  },
+  "32": {
+   "docs_longer_than_row": 741,
+   "pieces": 11006,
+   "rows": 4798,
+   "rows_lower_bound": 3894,
+   "padding_share": 0.1886,
+   "cross_doc_label_share": 0.0,
+   "tokens_seeing_other_docs_share": 0.0,
+   "ignored_label_share": 0.0717,
+   "ms": 0.9
+  },
+  "64": {
+   "docs_longer_than_row": 189,
+   "pieces": 10189,
+   "rows": 2305,
+   "rows_lower_bound": 1934,
+   "padding_share": 0.161,
+   "cross_doc_label_share": 0.0,
+   "tokens_seeing_other_docs_share": 0.0,
+   "ignored_label_share": 0.0691,
+   "ms": 0.73
+  },
+  "98": {
+   "docs_longer_than_row": 59,
+   "pieces": 10059,
+   "rows": 1459,
+   "rows_lower_bound": 1262,
+   "padding_share": 0.1353,
+   "cross_doc_label_share": 0.0,
+   "tokens_seeing_other_docs_share": 0.0,
+   "ignored_label_share": 0.0704,
+   "ms": 0.64
+  }
+ },
+ "best_fit_decreasing": {
+  "16": {
+   "docs_longer_than_row": 2106,
+   "pieces": 13686,
+   "rows": 7996,
+   "rows_lower_bound": 7954,
+   "padding_share": 0.0053,
+   "cross_doc_label_share": 0.0,
+   "tokens_seeing_other_docs_share": 0.0,
+   "ignored_label_share": 0.107,
+   "ms": 2223.41,
+   "docs_per_row_first_10pct": 1.0,
+   "docs_per_row_last_10pct": 4.31
+  },
+  "32": {
+   "docs_longer_than_row": 741,
+   "pieces": 11006,
+   "rows": 3895,
+   "rows_lower_bound": 3894,
+   "padding_share": 0.0005,
+   "cross_doc_label_share": 0.0,
+   "tokens_seeing_other_docs_share": 0.0,
+   "ignored_label_share": 0.0883,
+   "ms": 990.29,
+   "docs_per_row_first_10pct": 1.0,
+   "docs_per_row_last_10pct": 8.98
+  },
+  "64": {
+   "docs_longer_than_row": 189,
+   "pieces": 10189,
+   "rows": 1938,
+   "rows_lower_bound": 1934,
+   "padding_share": 0.0022,
+   "cross_doc_label_share": 0.0,
+   "tokens_seeing_other_docs_share": 0.0,
+   "ignored_label_share": 0.0821,
+   "ms": 434.98,
+   "docs_per_row_first_10pct": 1.0,
+   "docs_per_row_last_10pct": 18.74
+  },
+  "98": {
+   "docs_longer_than_row": 59,
+   "pieces": 10059,
+   "rows": 1262,
+   "rows_lower_bound": 1262,
+   "padding_share": 0.0003,
+   "cross_doc_label_share": 0.0,
+   "tokens_seeing_other_docs_share": 0.0,
+   "ignored_label_share": 0.0813,
+   "ms": 287.18,
+   "docs_per_row_first_10pct": 1.5,
+   "docs_per_row_last_10pct": 28.62
+  }
+ },
+ "scaling_seq64_ms": {
+  "5000": {
+   "next_fit": 0.38,
+   "best_fit_decreasing": 106.58
+  },
+  "10000": {
+   "next_fit": 0.79,
+   "best_fit_decreasing": 448.0
+  },
+  "20000": {
+   "next_fit": 1.53,
+   "best_fit_decreasing": 1869.69
+  },
+  "40000": {
+   "next_fit": 2.94,
+   "best_fit_decreasing": 7217.88
+  }
+ },
+ "timing": "pure Python, 1 warm-up + median of 3; placement only",
+ "power_policy": {
+  "cpufreq_driver": "amd-pstate-epp",
+  "governor": "powersave",
+  "epp": "balance_performance",
+  "platform_profile": "balanced"
+ }
+}

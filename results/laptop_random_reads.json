@@ -1,0 +1,39 @@
+{
+ "label": "measured",
+ "data": "2.0 GB file, 8192-byte reads, one at a time, cache dropped",
+ "machine": "laptop SSD",
+ "mb_per_s_median_of_3": {
+  "file_order": 2357,
+  "random_order": 113,
+  "block_32": 1189,
+  "block_100": 1309,
+  "block_500": 2241
+ },
+ "mb_per_s_runs": {
+  "file_order": [
+   2338,
+   2357,
+   2440
+  ],
+  "random_order": [
+   113,
+   113,
+   112
+  ],
+  "block_32": [
+   1188,
+   1189,
+   1195
+  ],
+  "block_100": [
+   1308,
+   1312,
+   1309
+  ],
+  "block_500": [
+   2239,
+   2285,
+   2241
+  ]
+ }
+}

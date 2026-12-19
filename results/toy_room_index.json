@@ -1,0 +1,69 @@
+{
+ "label": "measured",
+ "data": "toy lengths (seed 0); stream = 40k documents, end to end",
+ "seq_len": 64,
+ "power_policy": {
+  "cpufreq_driver": "amd-pstate-epp",
+  "governor": "powersave",
+  "epp": "balance_performance",
+  "platform_profile": "balanced"
+ },
+ "placement_only": {
+  "10000": {
+   "scan_ms": 431.4,
+   "index_ms": 6.5,
+   "same_rows": true
+  },
+  "20000": {
+   "scan_ms": 1752.6,
+   "index_ms": 14.4,
+   "same_rows": true
+  },
+  "40000": {
+   "scan_ms": 7179.1,
+   "index_ms": 36.4,
+   "same_rows": true
+  }
+ },
+ "stream_40000_by_buffer": {
+  "1000": {
+   "scan": {
+    "rows": 7756,
+    "padding_share": 0.0044,
+    "ms": 238.2
+   },
+   "index": {
+    "rows": 7756,
+    "padding_share": 0.0044,
+    "ms": 105.0,
+    "peak_mb": 1.13
+   }
+  },
+  "5000": {
+   "scan": {
+    "rows": 7740,
+    "padding_share": 0.0023,
+    "ms": 963.4
+   },
+   "index": {
+    "rows": 7740,
+    "padding_share": 0.0023,
+    "ms": 168.3,
+    "peak_mb": 5.53
+   }
+  },
+  "10000": {
+   "scan": {
+    "rows": 7738,
+    "padding_share": 0.0021,
+    "ms": 1825.7
+   },
+   "index": {
+    "rows": 7738,
+    "padding_share": 0.0021,
+    "ms": 184.7,
+    "peak_mb": 10.97
+   }
+  }
+ }
+}

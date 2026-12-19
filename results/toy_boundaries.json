@@ -1,0 +1,64 @@
+{
+ "label": "measured",
+ "data": "toy_corpus(10000, seed=0); concat + chunk; before = plain causal mask, after = position reset + boundary labels + block-diagonal mask",
+ "before": {
+  "16": {
+   "rows": 7723,
+   "padding_share": 0.0,
+   "rows_with_several_docs": 5229,
+   "cross_doc_label_share": 0.0809,
+   "tokens_seeing_other_docs_share": 0.4194,
+   "docs_cut_at_row_edge": 7084
+  },
+  "32": {
+   "rows": 3861,
+   "padding_share": 0.0,
+   "rows_with_several_docs": 3321,
+   "cross_doc_label_share": 0.0809,
+   "tokens_seeing_other_docs_share": 0.5996,
+   "docs_cut_at_row_edge": 3529
+  },
+  "64": {
+   "rows": 1930,
+   "padding_share": 0.0,
+   "rows_with_several_docs": 1867,
+   "cross_doc_label_share": 0.0809,
+   "tokens_seeing_other_docs_share": 0.7631,
+   "docs_cut_at_row_edge": 1763
+  },
+  "98": {
+   "rows": 1260,
+   "padding_share": 0.0,
+   "rows_with_several_docs": 1258,
+   "cross_doc_label_share": 0.0809,
+   "tokens_seeing_other_docs_share": 0.8391,
+   "docs_cut_at_row_edge": 1157
+  }
+ },
+ "after": {
+  "16": {
+   "rows": 7723,
+   "cross_doc_label_share": 0.0,
+   "tokens_seeing_other_docs_share": 0.0,
+   "ignored_label_share": 0.0809
+  },
+  "32": {
+   "rows": 3861,
+   "cross_doc_label_share": 0.0,
+   "tokens_seeing_other_docs_share": 0.0,
+   "ignored_label_share": 0.0809
+  },
+  "64": {
+   "rows": 1930,
+   "cross_doc_label_share": 0.0,
+   "tokens_seeing_other_docs_share": 0.0,
+   "ignored_label_share": 0.0809
+  },
+  "98": {
+   "rows": 1260,
+   "cross_doc_label_share": 0.0,
+   "tokens_seeing_other_docs_share": 0.0,
+   "ignored_label_share": 0.0809
+  }
+ }
+}

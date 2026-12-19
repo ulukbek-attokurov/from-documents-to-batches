@@ -1,0 +1,37 @@
+{
+ "label": "measured",
+ "data": "toy_corpus(10000, seed=0), boundaries applied to every packed row",
+ "seq_len": 64,
+ "strategies": {
+  "one_doc_per_row": {
+   "rows": 10000,
+   "padding_share": 0.8285,
+   "trained_share": 0.1715,
+   "targets_kept": 0.9663
+  },
+  "concat_chunk": {
+   "rows": 1930,
+   "padding_share": 0.0,
+   "trained_share": 0.9191,
+   "targets_kept": 0.9996
+  },
+  "next_fit": {
+   "rows": 2305,
+   "padding_share": 0.161,
+   "trained_share": 0.7699,
+   "targets_kept": 1.0
+  },
+  "bfd_whole": {
+   "rows": 1938,
+   "padding_share": 0.0022,
+   "trained_share": 0.9157,
+   "targets_kept": 1.0
+  },
+  "stream_1000": {
+   "rows": 1941,
+   "padding_share": 0.0037,
+   "trained_share": 0.9143,
+   "targets_kept": 1.0
+  }
+ }
+}

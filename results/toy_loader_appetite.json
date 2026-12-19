@@ -1,0 +1,38 @@
+{
+ "label": "loader: measured (toy store, cached); GPU: estimate from 6N",
+ "loader_tokens_per_s": {
+  "workers_0": 34884724,
+  "workers_2": 8542486
+ },
+ "loader_setup": {
+  "rows": 646,
+  "seq_len": 2048,
+  "batch_rows": 8
+ },
+ "gpu_tokens_per_s": {
+  "A100_124M": 167742,
+  "A100_0.5B": 41600,
+  "A100_7B": 2971,
+  "H100_124M": 531720,
+  "H100_0.5B": 131867,
+  "H100_7B": 9419
+ },
+ "gpu_assumptions": {
+  "peak_bf16_flops": {
+   "A100": 312000000000000.0,
+   "H100": 989000000000000.0
+  },
+  "mfu": 0.4,
+  "params": {
+   "124M": 124000000.0,
+   "0.5B": 500000000.0,
+   "7B": 7000000000.0
+  }
+ },
+ "power_policy": {
+  "cpufreq_driver": "amd-pstate-epp",
+  "governor": "powersave",
+  "epp": "balance_performance",
+  "platform_profile": "balanced"
+ }
+}

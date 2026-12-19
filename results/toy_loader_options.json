@@ -1,0 +1,76 @@
+{
+ "label": "measured; GPU step and row stalls are simulated",
+ "data": "toy store, 7756 rows, batches of 32",
+ "first_batch_ms_epochs_0_to_3_workers_4": {
+  "fork_persistent_False": [
+   43.2,
+   42.8,
+   41.7,
+   43.6
+  ],
+  "fork_persistent_True": [
+   40.6,
+   21.0,
+   16.6,
+   20.7
+  ],
+  "spawn_persistent_False": [
+   1590.1,
+   1404.1,
+   1451.7,
+   1478.5
+  ],
+  "spawn_persistent_True": [
+   1474.3,
+   20.6,
+   18.1,
+   17.0
+  ]
+ },
+ "prefetch_workers_2": {
+  "prefetch_1": {
+   "batches": 242,
+   "total_s": 2.327,
+   "wait_ms_per_batch": 4.515,
+   "gpu_idle_share": 0.4695,
+   "total_s_runs": [
+    2.327,
+    2.332,
+    2.25
+   ]
+  },
+  "prefetch_2": {
+   "batches": 242,
+   "total_s": 1.966,
+   "wait_ms_per_batch": 3.018,
+   "gpu_idle_share": 0.3716,
+   "total_s_runs": [
+    1.947,
+    1.966,
+    1.967
+   ]
+  },
+  "prefetch_8": {
+   "batches": 242,
+   "total_s": 1.627,
+   "wait_ms_per_batch": 1.618,
+   "gpu_idle_share": 0.2407,
+   "total_s_runs": [
+    1.626,
+    1.642,
+    1.627
+   ]
+  }
+ },
+ "stall": {
+  "every_rows": 200,
+  "seconds": 0.03
+ },
+ "gpu_step_s": 0.005,
+ "power_policy": {
+  "cpufreq_driver": "amd-pstate-epp",
+  "governor": "powersave",
+  "epp": "balance_performance",
+  "platform_profile": "balanced"
+ }
+}

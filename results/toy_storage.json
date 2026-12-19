@@ -1,0 +1,62 @@
+{
+ "label": "measured",
+ "data": "toy_corpus(n, seed=0), streaming packer, buffer 1000",
+ "seq_len": 64,
+ "power_policy": {
+  "cpufreq_driver": "amd-pstate-epp",
+  "governor": "powersave",
+  "epp": "balance_performance",
+  "platform_profile": "balanced"
+ },
+ "by_docs": {
+  "pickle": {
+   "10000": {
+    "rows": 1941,
+    "file_mb": 1.9,
+    "bytes_per_slot": 15.3,
+    "read_one_row_ms": 27.726,
+    "read_one_row_peak_mb": 18.204
+   },
+   "20000": {
+    "rows": 3867,
+    "file_mb": 3.82,
+    "bytes_per_slot": 15.43,
+    "read_one_row_ms": 51.303,
+    "read_one_row_peak_mb": 36.316
+   },
+   "40000": {
+    "rows": 7756,
+    "file_mb": 7.7,
+    "bytes_per_slot": 15.52,
+    "read_one_row_ms": 108.475,
+    "read_one_row_peak_mb": 73.257
+   }
+  },
+  "flat": {
+   "10000": {
+    "rows": 1941,
+    "file_mb": 0.55,
+    "bytes_per_slot": 4.45,
+    "read_one_row_ms": 0.286,
+    "read_one_row_peak_mb": 0.009,
+    "read_all_rows_mixed_order_ms": 48.821
+   },
+   "20000": {
+    "rows": 3867,
+    "file_mb": 1.1,
+    "bytes_per_slot": 4.45,
+    "read_one_row_ms": 0.339,
+    "read_one_row_peak_mb": 0.009,
+    "read_all_rows_mixed_order_ms": 105.675
+   },
+   "40000": {
+    "rows": 7756,
+    "file_mb": 2.21,
+    "bytes_per_slot": 4.45,
+    "read_one_row_ms": 0.294,
+    "read_one_row_peak_mb": 0.009,
+    "read_all_rows_mixed_order_ms": 197.595
+   }
+  }
+ }
+}

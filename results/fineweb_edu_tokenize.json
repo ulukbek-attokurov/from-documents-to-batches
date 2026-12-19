@@ -1,0 +1,33 @@
+{
+ "label": "measured",
+ "data": "first 50,000 documents of one FineWeb-Edu shard, Qwen2.5 tokenizer",
+ "produced_by": "model_input.tokenize.benchmark(load_tokenizer(), texts); the shard reader is not part of this repository",
+ "timing": "laptop, single run",
+ "docs": 50000,
+ "tokens": 52498449,
+ "chars_per_token": 4.615,
+ "length_quantiles": {
+  "p10": 210.0,
+  "p50": 621.0,
+  "p90": 1958.0,
+  "p99": 8459.9
+ },
+ "one_by_one_docs_per_s": 515,
+ "batch_docs_per_s": 1383,
+ "batch_tokens_per_s": 1452080,
+ "rayon_threads": "default (all cores)",
+ "padding_one_doc_per_row": {
+  "2048": {
+   "rows": 50000,
+   "padding_share": 0.6091,
+   "truncated_docs_share": 0.0936,
+   "tokens_lost_to_truncation_share": 0.2374
+  },
+  "4096": {
+   "rows": 50000,
+   "padding_share": 0.7773,
+   "truncated_docs_share": 0.0319,
+   "tokens_lost_to_truncation_share": 0.1312
+  }
+ }
+}

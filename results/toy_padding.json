@@ -1,0 +1,38 @@
+{
+ "label": "measured",
+ "data": "toy_corpus(10000, seed=0), pad_id = EOS = 0",
+ "reports": [
+  {
+   "docs": 10000,
+   "seq_len": 16,
+   "slots": 160000,
+   "padding_share": 0.5116,
+   "truncated_docs": 1952,
+   "targets_lost_share": 0.312
+  },
+  {
+   "docs": 10000,
+   "seq_len": 32,
+   "slots": 320000,
+   "padding_share": 0.6949,
+   "truncated_docs": 697,
+   "targets_lost_share": 0.1404
+  },
+  {
+   "docs": 10000,
+   "seq_len": 64,
+   "slots": 640000,
+   "padding_share": 0.8285,
+   "truncated_docs": 184,
+   "targets_lost_share": 0.0337
+  },
+  {
+   "docs": 10000,
+   "seq_len": 98,
+   "slots": 980000,
+   "padding_share": 0.8841,
+   "truncated_docs": 0,
+   "targets_lost_share": 0.0
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "label": "measured",
+ "data": "toy store, 7756 rows, block shuffle 100 / window 1000",
+ "batch_rows": 32,
+ "crash_after_batches": 150,
+ "power_policy": {
+  "cpufreq_driver": "amd-pstate-epp",
+  "governor": "powersave",
+  "epp": "balance_performance",
+  "platform_profile": "balanced"
+ },
+ "cases": {
+  "fast_forward_workers_0": {
+   "rows_per_epoch": 7744,
+   "rows_before_crash": 4800,
+   "restart_from_zero_rows_repeated": 4800,
+   "resumed_equals_uninterrupted": true,
+   "first_batch_after_resume_ms": 212.6
+  },
+  "stateful_workers_0": {
+   "rows_per_epoch": 7744,
+   "rows_before_crash": 4800,
+   "restart_from_zero_rows_repeated": 4800,
+   "resumed_equals_uninterrupted": true,
+   "first_batch_after_resume_ms": 17.8
+  },
+  "fast_forward_workers_2": {
+   "rows_per_epoch": 7744,
+   "rows_before_crash": 4800,
+   "restart_from_zero_rows_repeated": 4800,
+   "resumed_equals_uninterrupted": true,
+   "first_batch_after_resume_ms": 425.3
+  },
+  "stateful_workers_2": {
+   "rows_per_epoch": 7744,
+   "rows_before_crash": 4800,
+   "restart_from_zero_rows_repeated": 4800,
+   "resumed_equals_uninterrupted": true,
+   "first_batch_after_resume_ms": 50.0
+  }
+ }
+}

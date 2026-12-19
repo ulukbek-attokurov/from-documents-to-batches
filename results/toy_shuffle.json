@@ -1,0 +1,81 @@
+{
+ "label": "measured",
+ "data": "toy_corpus(40000, seed=0), streaming packer, buffer 1000",
+ "seq_len": 64,
+ "rows": 7756,
+ "batch_rows": 32,
+ "orders": {
+  "file_order": {
+   "batches": 242,
+   "largest_source_share": 0.986,
+   "largest_source_share_corpus": 0.3364,
+   "batches_with_one_source": 230,
+   "docs_per_row_lowest_batch": 1.25,
+   "docs_per_row_highest_batch": 15.12,
+   "docs_per_row_corpus": 5.26
+  },
+  "window_100": {
+   "batches": 242,
+   "largest_source_share": 0.9758,
+   "largest_source_share_corpus": 0.3364,
+   "batches_with_one_source": 206,
+   "docs_per_row_lowest_batch": 2.66,
+   "docs_per_row_highest_batch": 8.75,
+   "docs_per_row_corpus": 5.26
+  },
+  "window_1000": {
+   "batches": 242,
+   "largest_source_share": 0.828,
+   "largest_source_share_corpus": 0.3364,
+   "batches_with_one_source": 51,
+   "docs_per_row_lowest_batch": 2.81,
+   "docs_per_row_highest_batch": 8.06,
+   "docs_per_row_corpus": 5.26
+  },
+  "window_4000": {
+   "batches": 242,
+   "largest_source_share": 0.492,
+   "largest_source_share_corpus": 0.3364,
+   "batches_with_one_source": 0,
+   "docs_per_row_lowest_batch": 2.91,
+   "docs_per_row_highest_batch": 7.88,
+   "docs_per_row_corpus": 5.26
+  },
+  "block_500_window_1000": {
+   "batches": 242,
+   "largest_source_share": 0.5557,
+   "largest_source_share_corpus": 0.3364,
+   "batches_with_one_source": 0,
+   "docs_per_row_lowest_batch": 2.91,
+   "docs_per_row_highest_batch": 8.38,
+   "docs_per_row_corpus": 5.26
+  },
+  "block_100_window_1000": {
+   "batches": 242,
+   "largest_source_share": 0.4638,
+   "largest_source_share_corpus": 0.3364,
+   "batches_with_one_source": 0,
+   "docs_per_row_lowest_batch": 3.12,
+   "docs_per_row_highest_batch": 8.97,
+   "docs_per_row_corpus": 5.26
+  },
+  "block_32_window_1000": {
+   "batches": 242,
+   "largest_source_share": 0.4365,
+   "largest_source_share_corpus": 0.3364,
+   "batches_with_one_source": 0,
+   "docs_per_row_lowest_batch": 3.16,
+   "docs_per_row_highest_batch": 9.19,
+   "docs_per_row_corpus": 5.26
+  },
+  "global": {
+   "batches": 242,
+   "largest_source_share": 0.4211,
+   "largest_source_share_corpus": 0.3364,
+   "batches_with_one_source": 0,
+   "docs_per_row_lowest_batch": 3.31,
+   "docs_per_row_highest_batch": 7.94,
+   "docs_per_row_corpus": 5.26
+  }
+ }
+}

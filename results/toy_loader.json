@@ -1,0 +1,141 @@
+{
+ "label": "measured; GPU step and heavy-row work are simulated",
+ "row_work_s": 0.00015,
+ "data": "toy_corpus(40000, seed=0) packed at 64: 7756 rows",
+ "batch_rows": 32,
+ "gpu_step_s": 0.005,
+ "power_policy": {
+  "cpufreq_driver": "amd-pstate-epp",
+  "governor": "powersave",
+  "epp": "balance_performance",
+  "platform_profile": "balanced"
+ },
+ "runs": {
+  "one_process_data_only": {
+   "batches": 242,
+   "total_s": 0.306,
+   "wait_ms_per_batch": 1.199,
+   "gpu_idle_share": 0.9482,
+   "total_s_runs": [
+    0.306,
+    0.309,
+    0.304
+   ]
+  },
+  "one_process": {
+   "batches": 242,
+   "total_s": 1.614,
+   "wait_ms_per_batch": 1.591,
+   "gpu_idle_share": 0.2386,
+   "total_s_runs": [
+    1.614,
+    1.619,
+    1.602
+   ]
+  },
+  "workers_1": {
+   "batches": 242,
+   "total_s": 1.588,
+   "wait_ms_per_batch": 1.452,
+   "gpu_idle_share": 0.2214,
+   "total_s_runs": [
+    1.588,
+    1.6,
+    1.585
+   ]
+  },
+  "workers_2": {
+   "batches": 242,
+   "total_s": 1.596,
+   "wait_ms_per_batch": 1.493,
+   "gpu_idle_share": 0.2264,
+   "total_s_runs": [
+    1.596,
+    1.596,
+    1.602
+   ]
+  },
+  "workers_4": {
+   "batches": 242,
+   "total_s": 1.614,
+   "wait_ms_per_batch": 1.563,
+   "gpu_idle_share": 0.2344,
+   "total_s_runs": [
+    1.621,
+    1.614,
+    1.609
+   ]
+  },
+  "heavy_rows_workers_0": {
+   "batches": 242,
+   "total_s": 2.77,
+   "wait_ms_per_batch": 6.372,
+   "gpu_idle_share": 0.5567,
+   "total_s_runs": [
+    2.77,
+    2.767,
+    2.781
+   ]
+  },
+  "heavy_rows_workers_1": {
+   "batches": 242,
+   "total_s": 1.927,
+   "wait_ms_per_batch": 2.864,
+   "gpu_idle_share": 0.3596,
+   "total_s_runs": [
+    1.921,
+    1.927,
+    1.934
+   ]
+  },
+  "heavy_rows_workers_2": {
+   "batches": 242,
+   "total_s": 1.603,
+   "wait_ms_per_batch": 1.523,
+   "gpu_idle_share": 0.2299,
+   "total_s_runs": [
+    1.604,
+    1.603,
+    1.599
+   ]
+  },
+  "heavy_rows_workers_4": {
+   "batches": 242,
+   "total_s": 1.625,
+   "wait_ms_per_batch": 1.609,
+   "gpu_idle_share": 0.2395,
+   "total_s_runs": [
+    1.631,
+    1.625,
+    1.615
+   ]
+  },
+  "stream_one_epoch": {
+   "workers_0": {
+    "rows_delivered": 7744,
+    "distinct_rows": 7744
+   },
+   "sharded_workers_0": {
+    "rows_delivered": 7744,
+    "distinct_rows": 7744
+   },
+   "workers_4": {
+    "rows_delivered": 30976,
+    "distinct_rows": 7744
+   },
+   "sharded_workers_4": {
+    "rows_delivered": 7680,
+    "distinct_rows": 7680
+   },
+   "sharded_rank_0_of_2_workers_2": {
+    "rows_delivered": 3840,
+    "distinct_rows": 3840
+   },
+   "sharded_rank_1_of_2_workers_2": {
+    "rows_delivered": 3840,
+    "distinct_rows": 3840
+   }
+  }
+ },
+ "median_note": "the run with the median total_s"
+}
